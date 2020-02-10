@@ -1,1 +1,1 @@
-Welcome to the jjs wiki!
+See [JJS docs for details](https://mikailbag.github.io/jjs/man)
