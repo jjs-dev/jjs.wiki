@@ -1,1 +1,1 @@
-See [JJS docs for details](https://mikailbag.github.io/jjs/man)
+See [JJS docs](https://mikailbag.github.io/jjs/man) for details
